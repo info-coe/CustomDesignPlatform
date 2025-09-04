@@ -1,7 +1,3 @@
-.App {
-  text-align: center;
-}
-
 .App-logo {
   height: 40vmin;
   pointer-events: none;
@@ -35,4 +31,14 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); } /* small move, only 4px */
+}
+
+.icon-float {
+  display: inline-block;
+  animation: float 2s ease-in-out infinite; /* slower, smoother */
 }
