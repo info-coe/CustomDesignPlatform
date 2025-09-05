@@ -204,38 +204,16 @@ const CustomDesignPlatform = () => {
     setDesignElements([]);
   };
 
-  // const StepIndicator = () => (
-  //   <div className="flex items-center justify-center mb-8">
-  //     {[1, 2, 3, 4, 5].map((step, index) => {
-  //       const isActive = currentStep >= step;
-  //       const stepClass = isActive ? 'bg-blue-600 text-white' : 'bg-gray-200 text-gray-600';
-  //       const lineClass = currentStep > step ? 'bg-blue-600' : 'bg-gray-200';
-
-  //       return (
-  //         <div key={step} className="flex items-center">
-  //           <div className={`w-10 h-10 rounded-full flex items-center justify-center text-sm font-medium ${stepClass}`}>
-  //             {step}
-  //           </div>
-  //           {index < 4 && (
-  //             <div className={`w-12 h-1 mx-2 ${lineClass}`} />
-  //           )}
-  //         </div>
-  //       );
-  //     })}
-  //   </div>
-  // );
   const StepIndicator = () => (
     <div className="flex items-center justify-center mb-8 w-full px-2">
       {[1, 2, 3, 4, 5].map((step, index) => {
-        let stepClass = "bg-gray-200 text-gray-600"; // default upcoming
+        let stepClass = "bg-gray-200 text-gray-600"; 
         let lineClass = "bg-gray-200";
 
         if (currentStep > step) {
-          // ✅ completed
           stepClass = "bg-green-600 text-white";
           lineClass = "bg-green-600";
         } else if (currentStep === step) {
-          // 🔵 active
           stepClass = "bg-blue-600 text-white";
         }
 
@@ -289,7 +267,6 @@ const CustomDesignPlatform = () => {
             <div className="grid md:grid-cols-3 gap-6">
               {/* Upload Board */}
               <div className="border-2 border-dashed border-gray-500 rounded-lg p-6 shadow-[0_3px_10px_rgb(0,0,0,0.2)] text-center hover:border-blue-400 transition-colors bg-amber-50 transition delay-100 duration-200 ease-in-out hover:-translate-y-1 hover:scale-105">
-                {/* <Image className="mx-auto mb-4 text-gray-400" size={48} /> */}
                 <div className="flex justify-center">
                   <div
                     className=" text-white flex items-center justify-center"
@@ -341,7 +318,6 @@ const CustomDesignPlatform = () => {
 
               {/* Text Description */}
               <div className="border border-gray-300 rounded-lg p-6 shadow-[0_3px_10px_rgb(0,0,0,0.2)] transition delay-100 duration-200 ease-in-out hover:-translate-y-1 hover:scale-105">
-                {/* <Type className="mx-auto mb-4 text-gray-400" size={48} /> */}
                  <div className="flex justify-center">
                   <div
                     className=" text-white flex items-center justify-center"
@@ -377,7 +353,6 @@ const CustomDesignPlatform = () => {
 
               {/* Image URL */}
               <div className="border border-gray-300 rounded-lg p-6 shadow-[0_3px_10px_rgb(0,0,0,0.2)] transition delay-100 duration-200 ease-in-out hover:-translate-y-1 hover:scale-105">
-                {/* <Image className="mx-auto mb-4 text-gray-400" size={48} /> */}
                 <div className="flex justify-center">
                   <div
                     className=" text-white flex items-center justify-center"
@@ -444,6 +419,7 @@ const CustomDesignPlatform = () => {
               {generatedMockups.map((mockup) => (
                 <div
                   key={mockup.id}
+                   onClick={() => selectMockup(mockup)}
                   className="border shadow-[0_3px_10px_rgb(0,0,0,0.2)] border-gray-300 rounded-lg p-2 hover:border-blue-400 cursor-pointer transition-colors transition delay-100 duration-200 ease-in-out hover:-translate-y-1 hover:scale-105"
                 >
                   <img
@@ -455,7 +431,6 @@ const CustomDesignPlatform = () => {
                     {mockup.name}
                   </h3>
                   <button
-                    onClick={() => selectMockup(mockup)}
                     className="w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700 transition-colors"
                   >
                     Select This Design
@@ -699,7 +674,6 @@ const CustomDesignPlatform = () => {
         {currentStep === 5 && pricing && (
           <div className="bg-white rounded-lg shadow-sm p-8">
             <h2 className="text-2xl font-bold mb-6 flex items-center">
-              {/* <DollarSign className="mr-3" /> */}
               $ Price Estimate & Vendor Assignment
             </h2>
 

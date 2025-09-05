@@ -35,10 +35,10 @@
 
 @keyframes float {
   0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-3px); } /* small move, only 4px */
+  50% { transform: translateY(-3px); } 
 }
 
 .icon-float {
   display: inline-block;
-  animation: float 2s ease-in-out infinite; /* slower, smoother */
+  animation: float 2s ease-in-out infinite; 
 }
