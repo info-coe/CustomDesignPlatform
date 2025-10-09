@@ -1,6 +1,6 @@
 // import logo from './logo.svg';
 import './App.css';
-import CustomDesignPlatform from './Page/CustomDesignPlatform ';
+import CustomDesignPlatform from './Page/CustomDesignPlatform';
 
 function App() {
   return (
