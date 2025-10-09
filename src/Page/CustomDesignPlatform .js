@@ -271,15 +271,15 @@ const CustomDesignPlatform = () => {
                   <div
                     className=" text-white flex items-center justify-center"
                     style={{
-                      width: "65px",
-                      height: "65px",
+                      width: "75px",
+                      height: "75px",
                       borderRadius: "50%",
                       backgroundColor:"#90A1B9"
                     }}
                   >
                 <i
                   className="bi bi-images  icon-float"
-                  style={{ fontSize: "30px" }}
+                  style={{ fontSize: "40px" }}
                 ></i>
                 </div>
                 </div>
@@ -322,15 +322,15 @@ const CustomDesignPlatform = () => {
                   <div
                     className=" text-white flex items-center justify-center"
                     style={{
-                      width: "65px",
-                      height: "65px",
+                      width: "75px",
+                      height: "75px",
                       borderRadius: "50%",
                       backgroundColor:"#90A1B9"
                     }}
                   >
                 <i
                   className="bi bi-chat-left-text-fill icon-float"
-                  style={{ fontSize: "30px" }}
+                  style={{ fontSize: "40px" }}
                 ></i>
                 </div>
                 </div>
@@ -357,15 +357,15 @@ const CustomDesignPlatform = () => {
                   <div
                     className=" text-white flex items-center justify-center"
                     style={{
-                      width: "65px",
-                      height: "65px",
+                      width: "75px",
+                      height: "75px",
                       borderRadius: "50%",
                       backgroundColor:"#90A1B9"
                     }}
                   >
                     <i
                       className="bi bi-link-45deg icon-float"
-                      style={{ fontSize: "30px" }}
+                      style={{ fontSize: "40px" }}
                     ></i>
                   </div>
                 </div>
