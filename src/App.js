@@ -4,7 +4,7 @@ import CustomDesignPlatform from './Page/CustomDesignPlatform';
 
 function App() {
   return (
-    <div className="App" basename="CustomDesignPlatform">
+    <div className="App">
     <CustomDesignPlatform/>
     </div>
   );
